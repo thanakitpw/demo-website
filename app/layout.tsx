@@ -12,8 +12,9 @@ const plexThai = IBM_Plex_Sans_Thai({
 });
 
 export const metadata: Metadata = {
-  title: 'BrandName — โซลูชันสำหรับธุรกิจคุณ',
+  title: 'Best Solutions Skill — โซลูชันสำหรับธุรกิจคุณ',
   description: 'เว็บไซต์บริษัท สไตล์ Modern Minimal',
+  icons: { icon: '/logo.png' },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

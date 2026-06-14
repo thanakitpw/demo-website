@@ -1,5 +1,6 @@
 'use client';
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 
 const LINKS = [
@@ -17,7 +18,10 @@ export default function Navbar() {
   return (
     <header className="navbar">
       <div className="container">
-        <Link className="brand" href="/"><span className="diamond">◆</span> BrandName</Link>
+        <Link className="brand" href="/">
+          <Image src="/logo.png" alt="Best Solutions Skill" width={40} height={40} className="brand-logo" priority />
+          <span>Best Solutions</span>
+        </Link>
         <nav className="nav-links">
           {LINKS.map((l) => (
             <Link key={l.href} href={l.href} className={isActive(l.href) ? 'active' : ''}>

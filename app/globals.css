@@ -47,8 +47,10 @@ img { max-width: 100%; display: block; }
   border-bottom: 1px solid var(--color-border);
 }
 .navbar .container { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; padding-bottom: 16px; }
-.brand { font-weight: 700; font-size: 18px; letter-spacing: -.5px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; letter-spacing: -.5px; }
 .brand .diamond { color: var(--color-accent); }
+.brand-logo { border-radius: 50%; display: block; }
+.footer-brand { display: inline-flex; align-items: center; gap: 8px; }
 .nav-links { display: flex; gap: 28px; font-size: 14px; color: #555; }
 .nav-links a:hover { color: var(--color-accent); }
 .nav-links a.active { color: var(--color-accent); font-weight: 600; }
