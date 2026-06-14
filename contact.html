@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อเรา — BrandName</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="diamond">◆</span> BrandName</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn btn-primary">เริ่มต้นใช้งาน</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container"><h1>ติดต่อเรา</h1><p>มีคำถาม? เราพร้อมช่วยเหลือคุณ</p></div>
+  </section>
+
+  <section class="section surface">
+    <div class="container contact-grid">
+      <form class="form" onsubmit="return false;">
+        <div><label for="name">ชื่อ</label><input id="name" type="text" placeholder="ชื่อของคุณ"></div>
+        <div><label for="email">อีเมล</label><input id="email" type="email" placeholder="you@example.com"></div>
+        <div><label for="msg">ข้อความ</label><textarea id="msg" rows="5" placeholder="พิมพ์ข้อความ..."></textarea></div>
+        <button type="submit" class="btn btn-primary">ส่งข้อความ</button>
+      </form>
+      <div class="contact-info">
+        <div class="eyebrow">ข้อมูลติดต่อ</div>
+        <h2 class="section-title" style="margin-bottom:20px;">ช่องทางอื่น</h2>
+        <p>📍 123 ถนนตัวอย่าง เขตตัวอย่าง กรุงเทพฯ 10000</p>
+        <p>📞 02-xxx-xxxx</p>
+        <p>✉️ hello@brandname.com</p>
+        <p style="margin-top:16px;">Facebook · LINE · Instagram</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <span><span class="diamond" style="color:var(--color-accent)">◆</span> BrandName © 2026</span>
+      <span>Privacy · Terms · Facebook · LINE</span>
+    </div>
+  </footer>
+</body>
+</html>
