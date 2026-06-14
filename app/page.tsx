@@ -3,6 +3,9 @@ import { createSupabaseClient } from '@/lib/supabase';
 import ArticleCard from '@/components/article-card';
 import type { Article } from '@/lib/types';
 
+// ดึงบทความใหม่อัตโนมัติทุก 60 วินาที (บทความจัดการผ่าน Supabase Dashboard)
+export const revalidate = 60;
+
 export default async function HomePage() {
   const supabase = createSupabaseClient();
   const { data } = await supabase
