@@ -12,7 +12,7 @@
   --radius-md: 9px;
   --radius-lg: 14px;
   --maxw: 960px;
-  --font: 'IBM Plex Sans', 'IBM Plex Sans Thai', -apple-system, system-ui, sans-serif;
+  --font: var(--font-plex), var(--font-plex-thai), -apple-system, system-ui, sans-serif;
 }
 
 /* ===== Reset ===== */
