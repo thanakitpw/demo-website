@@ -1,6 +1,17 @@
 import Link from 'next/link';
+import { createSupabaseClient } from '@/lib/supabase';
+import ArticleCard from '@/components/article-card';
+import type { Article } from '@/lib/types';
 
-export default function HomePage() {
+export default async function HomePage() {
+  const supabase = createSupabaseClient();
+  const { data } = await supabase
+    .from('articles')
+    .select('*')
+    .eq('published', true)
+    .order('published_at', { ascending: false })
+    .limit(3);
+  const latest = (data ?? []) as Article[];
   return (
     <>
       <section className="hero">
@@ -41,7 +52,20 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* latest articles: Task 7 */}
+      <section className="section surface center">
+        <div className="container">
+          <div className="eyebrow">บทความล่าสุด</div>
+          <h2 className="section-title">ความรู้ &amp; ข่าวสาร</h2>
+          {latest.length > 0 ? (
+            <div className="grid-3 mt-40">
+              {latest.map((a) => <ArticleCard key={a.id} article={a} />)}
+            </div>
+          ) : (
+            <p className="mt-40" style={{ color: 'var(--color-muted)' }}>ยังไม่มีบทความ</p>
+          )}
+          <div className="mt-24"><Link href="/blog" className="btn btn-outline">ดูบทความทั้งหมด →</Link></div>
+        </div>
+      </section>
 
       <section className="section accent cta-band">
         <div className="container">
